@@ -1,0 +1,15 @@
+                🤖 OpenClaw (Local AI)
+                        │
+                        ▼
+        🔐 SecureBridge Gateway (Node.js)
+                        │
+        ┌───────────────┼───────────────┐
+        ▼               ▼               ▼
+   🔑 Auth Layer    🧠 Policy Engine   📊 Audit Logs
+    (Auth0)         (Rules/Scopes)     (MongoDB)
+        │
+        ▼
+   🧾 Auth0 Token Vault
+        │
+        ▼
+🌐 External APIs (GitHub, Payments, SaaS)
